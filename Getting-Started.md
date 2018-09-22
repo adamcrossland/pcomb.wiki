@@ -117,7 +117,7 @@ Run the parser against some text. While our currently-defined parser is triviall
 
 It returns a `ParseResult` type:
 
-    export type ParseResult = boolean, ParserInput, ParserOutput;
+    export type ParseResult = [boolean, ParserInput, ParserOutput];
 
 We can tell if the parser matched the input text by examining result[0], which will be true if it did and false otherwise. The second returned value, a `ParserInput` holds the state of the input data once the parser is done consuming it, and the third value, a `ParserOutput` has all the distinct matched values from all of the parsers that ran, as well as all of the application-specific information that was retained.
 
